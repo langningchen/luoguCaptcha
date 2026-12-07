@@ -9,7 +9,7 @@ certifi==2026.10.19
 charset-normalizer==3.4.4
 datasets==5.0.1
 dill==0.4.0
-filelock==3.20.3
+filelock==4.3.0
 flatbuffers==25.9.23
 frozenlist==1.8.0
 fsspec==2026.6.0
